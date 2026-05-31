@@ -1,0 +1,19 @@
+{
+  "name": "@tg-ats/channel-starter",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev:api": "tsx watch src/server.ts",
+    "dev:web": "pnpm --filter @tg-ats/channel-starter-web dev",
+    "typecheck": "tsc -p tsconfig.json --noEmit && pnpm --filter @tg-ats/channel-starter-web typecheck"
+  },
+  "dependencies": {
+    "@tg-ats/telegram-init-data": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  }
+}
